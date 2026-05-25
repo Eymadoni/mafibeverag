@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mafi Beverage Distribution Company</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#070707;
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo-container{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-img{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid #d4af37;
+}
+
+.logo-text{
+font-size:24px;
+font-weight:800;
+color:#d4af37;
+}
+
+.logo-text span{
+color:white;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-weight:500;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+/* ===== FACTORY INTERIOR (IMMEDIATELY AFTER LOGO SECTION) ===== */
+.factory-production{
+margin-top:90px;
+height:60vh;
+background:
+linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.factory-production h2{
+font-size:38px;
+color:#d4af37;
+text-transform:uppercase;
+letter-spacing:2px;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.78)),
+url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.hero-content h1{
+font-size:60px;
+font-weight:800;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:850px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.hero-btn{
+padding:15px 35px;
+background:#d4af37;
+color:black;
+border-radius:50px;
+text-decoration:none;
+font-weight:700;
+}
+
+/* SECTIONS */
+section{
+padding:90px 8%;
+}
+
+.section-title{
+font-size:40px;
+text-align:center;
+color:#d4af37;
+margin-bottom:30px;
+}
+
+/* ABOUT */
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+/* PRODUCTS */
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.product-card{
+background:#111;
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+/* STORY */
+.story{
+background:#0f0f0f;
+padding:50px;
+border-radius:25px;
+margin-top:30px;
+}
+
+.story p{
+line-height:2;
+margin-bottom:15px;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* CONTACT */
+.contact-box{
+background:#111;
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
+
+/* FOOTER */
+footer{
+background:black;
+text-align:center;
+padding:25px;
+}
+
+/* WHATSAPP */
+.whatsapp-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px 18px;
+border-radius:50px;
+color:white;
+font-weight:700;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER (LOGO TOP LEFT) -->
+<header>
+
+<div class="logo-container">
+<img src="https://i.ibb.co/Y7qdFBWS/Screenshot-20260525-082042.jpg" class="logo-img">
+<div class="logo-text">Mafi <span>Beverage Distribution Company</span></div>
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#story">Story</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- FACTORY INTERIOR (RIGHT AFTER LOGO SECTION AS REQUESTED) -->
+<section class="factory-production">
+<h2>Inside Our Production & Pallet Warehouse Facility</h2>
+</section>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Mafi Beverage Distribution Company</h1>
+
+<p>
+Delivering premium beverage distribution with professionalism, speed, trust and excellence across Nigeria.
+</p>
+
+<a href="#contact" class="hero-btn">Get In Touch</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">Who We Are</h2>
+
+<div class="about">
+<img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+<p>We are a trusted beverage distribution company serving Nigeria.</p>
+<p>We handle wholesale, retail and logistics distribution.</p>
+<p>We deliver with speed, safety and professionalism.</p>
+</div>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+<h2 class="section-title">Products</h2>
+
+<div class="products">
+<div class="product-card">Soft Drinks</div>
+<div class="product-card">Energy Drinks</div>
+<div class="product-card">Bulk Supply</div>
+</div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+<h2 class="section-title">From Grass To Grace</h2>
+
+<div class="story">
+<p>Mafi Beverage Distribution Company started small with a vision.</p>
+<p>Through hard work and consistency, it grew into a trusted brand.</p>
+<p>Today it stands strong in beverage distribution across regions.</p>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+<img src="https://i.ibb.co/Ndwgwh9m/file-0000000037587246956bef577f00d46a.jpg">
+<img src="https://i.ibb.co/JjKL7s22/file-0000000079d472439a0e0334679c4e78.jpg">
+<img src="https://i.ibb.co/SXcysK4q/file-000000008da87243818ec2f392547e6b-2.jpg">
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+
+<div class="contact-box">
+<p>Email: emmyyahaya19@gmail.com</p>
+<p>Phone: +2349030741429</p>
+<p>Location: RCCG Camp, Lagos-Ibadan Expressway, Ogun State</p>
+</div>
+</section>
+
+<footer>
+© 2026 Mafi Beverage Distribution Company
+</footer>
+
+<a href="https://wa.me/2349030741429" class="whatsapp-btn">
+WhatsApp Us
+</a>
+
+</body>
+</html>
